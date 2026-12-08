@@ -49,22 +49,11 @@
     .section{padding:34px 0}
     .section h2{margin:0 0 14px; font-size:clamp(22px,3.2vw,30px); color:var(--brand-blue)}
 
-    /* HERO (full image, no crop) */
-    .hero-vid{position:relative}
-    .hero-vid .media{width:100%; height:auto; background:#0a3d91}
-    .hero-vid img{width:100%; height:auto; display:block; object-fit:contain}
-    .hero-vid::after{
-      content:""; position:absolute; inset:0;
-      background:linear-gradient(180deg,rgba(0,0,0,.16),rgba(0,0,0,.08));
-      pointer-events:none;
-    }
+    /* HERO */
+    .hero-vid img{display:block; width:100%; height:auto}
     .hero-title{
-      position:absolute; inset:0; display:grid; place-items:center; z-index:2; text-align:center; padding:18px;
-    }
-    .hero-title h1{
-      margin:0; font-size:clamp(26px,5vw,48px); font-weight:700;
-      color:rgba(255,255,255,.85);
-      text-shadow:0 6px 18px rgba(0,0,0,.45);
+      position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+      overflow:hidden; clip-path:inset(50%); white-space:nowrap;
     }
 
     /* Cards / shells */
@@ -267,18 +256,16 @@
   </header>
 
   <!-- HERO -->
-  <section class="hero-vid" aria-label="Hero">
-    <div class="media">
-      <img
-        src="images/banner.png?v=4"
-        alt="Reliable Renting in Curaçao"
-        width="1920"
-        height="700"
-        loading="eager"
-        decoding="async"
-      >
-    </div>
-    <div class="hero-title reveal show"><h1>Car Rental</h1></div>
+  <section class="hero-vid" aria-labelledby="hero-title">
+    <h1 class="hero-title" id="hero-title">Car Rental in Curaçao</h1>
+    <img
+      src="images/hero-banner.webp"
+      alt="Visiting Curaçao? Rent a car with Reliable Renting. Online booking, friendly service, clean cars, and flexible rental options. Call +5999 688-7777 or email reliable.renting1@gmail.com. Visit reliablecarrental.net or Kaya Kasha 23."
+      width="1024"
+      height="391"
+      fetchpriority="high"
+      decoding="async"
+    >
   </section>
 
   <!-- BOOKING -->
